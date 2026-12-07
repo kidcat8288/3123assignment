@@ -1,6 +1,0 @@
-node_modules/
-.env
-logs/*.log
-!logs/sample.log
-npm-debug.log*
-.DS_Store
